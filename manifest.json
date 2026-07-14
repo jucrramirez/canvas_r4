@@ -1,0 +1,9 @@
+{
+  "id": "canvas-forge",
+  "name": "Canvas Forge",
+  "version": "1.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "Render and edit Cursor-style interactive canvases (tables, charts, diagrams, dashboards) from portable JSON files. No AI keys required.",
+  "author": "Canvas Forge",
+  "isDesktopOnly": false
+}
